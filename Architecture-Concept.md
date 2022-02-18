@@ -6,6 +6,10 @@ Purpose of this System is to have the possibility to sign a file and verify the 
 
 # Context
 ![Context Diagram](https://github.com/DDD-Journey/minisign-web/blob/main/minisign-web_context-diagram.drawio.png)
+| System | Description |
+| --- | --- |
+| User | The User who use the system |
+| minisign-web | The system to build |
 
 # Solution Strategy
 * Build the Backend with Java 
